@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coleção Coque Vivo — Vídeos</title>
+<style>
+:root{
+  --green-900:#244c2d;
+  --green-800:#315f39;
+  --green-700:#477448;
+  --green-600:#648e4f;
+  --green-500:#7da65e;
+  --green-300:#b7c99a;
+  --cream:#f7f2e7;
+  --cream-2:#efe8d7;
+  --paper:#fffaf0;
+  --paper-2:#fffdf8;
+  --ink:#243326;
+  --muted:#647064;
+  --line:#d8d7bd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;
+  background:var(--cream);position:relative;min-height:100vh;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:url('assets/fundo-cidade-dvd.jpg') center top/1180px auto repeat-y;
+  opacity:.12;pointer-events:none;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;
+  background:rgba(247,242,231,.82);pointer-events:none;
+}
+a{color:inherit} img{max-width:100%}
+
+.topnav{
+  position:sticky;top:0;z-index:40;background:rgba(255,253,248,.95);
+  border-bottom:1px solid rgba(100,142,79,.24);backdrop-filter:blur(10px);
+}
+.topnav-inner{max-width:1180px;margin:auto;padding:13px 20px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.topnav strong{font-size:12px;letter-spacing:.11em;text-transform:uppercase;margin-right:auto;color:var(--green-900)}
+.topnav a{font-size:12px;text-decoration:none;padding:7px 10px;border-radius:999px;color:var(--green-900);border:1px solid transparent}
+.topnav a:hover{background:#f0eedf;border-color:#d7ddc7}
+.topnav a.active{background:var(--green-800);color:#fff}
+
+.hero-shell{padding:30px 20px 0;background:transparent}
+.hero{
+  max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(360px,.9fr) minmax(0,1.1fr);
+  min-height:470px;border:1px solid rgba(100,142,79,.42);border-radius:30px;overflow:hidden;
+  background:rgba(255,250,240,.94);box-shadow:0 18px 44px rgba(61,72,54,.09);position:relative;
+}
+.hero::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:56%;
+  background:url('assets/fundo-cidade-dvd.jpg') center/cover no-repeat;opacity:.13;pointer-events:none;
+}
+.hero-copy{padding:58px 48px 54px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--green-700);margin-bottom:16px;font-weight:700}
+.hero-logo-panel{display:inline-block;align-self:flex-start;margin-bottom:22px;border-radius:10px;overflow:hidden;box-shadow:0 2px 0 rgba(100,142,79,.28)}
+.hero-logo{width:290px;height:auto;display:block}
+.hero-copy h1{font:700 52px/1 Georgia,'Times New Roman',serif;margin:0 0 18px;color:var(--green-900)}
+.hero-copy p{font-size:17px;line-height:1.65;max-width:470px;margin:0;color:#3f5141}
+.hero-copy::after{content:"";width:125px;height:3px;background:var(--green-600);border-radius:999px;margin-top:22px}
+.hero-photo-wrap{position:relative;min-height:470px;overflow:hidden}
+.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-photo-wrap::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,250,240,.82) 0%,rgba(255,250,240,.15) 20%,rgba(255,250,240,0) 42%)}
+
+.jumpbar{background:transparent}
+.jumpbar-inner{max-width:1180px;margin:auto;padding:24px 20px 10px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.jumpbar a{
+  min-width:200px;text-align:center;text-decoration:none;border:1px solid var(--green-600);border-radius:13px;
+  color:var(--green-900);background:rgba(255,253,248,.92);padding:14px 26px;font-size:13px;font-weight:800;letter-spacing:.08em;
+  box-shadow:0 5px 16px rgba(61,72,54,.06);transition:.18s ease;
+}
+.jumpbar a:first-child{background:var(--green-700);color:#fff;border-color:var(--green-700)}
+.jumpbar a:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(61,72,54,.11)}
+
+.content{max-width:1180px;margin:auto;padding:24px 20px 78px}
+.volume{
+  scroll-margin-top:88px;background:rgba(255,250,240,.9);border:1px solid rgba(100,142,79,.30);
+  border-radius:28px;padding:30px 28px 32px;box-shadow:0 10px 30px rgba(61,72,54,.055);
+  position:relative;overflow:hidden;
+}
+.volume::before{
+  content:"";position:absolute;right:-80px;bottom:-90px;width:350px;height:280px;
+  background:url('assets/fundo-cidade-dvd.jpg') center/cover no-repeat;opacity:.055;pointer-events:none;
+}
+.volume + .volume{margin-top:30px}
+.volume-head{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:end;margin-bottom:25px;position:relative;z-index:1}
+.volume-index{font:700 12px/1 Arial,Helvetica,sans-serif;color:var(--green-700);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;padding-bottom:13px}
+.volume-title-wrap{border-bottom:1px solid var(--green-600);padding-bottom:10px;position:relative}
+.volume-title-wrap::after{content:"";position:absolute;right:0;bottom:-3px;width:6px;height:6px;border-radius:50%;background:var(--green-800)}
+.volume-title{font:700 36px/1.05 Georgia,'Times New Roman',serif;margin:0;color:var(--green-900)}
+.volume-title small{display:inline;margin-left:10px;font:400 12px/1.4 Arial,Helvetica,sans-serif;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;position:relative;z-index:1}
+.video-card{
+  background:rgba(255,253,248,.96);border:1px solid #dedbc8;border-radius:19px;overflow:hidden;
+  display:flex;flex-direction:column;min-width:0;box-shadow:0 5px 15px rgba(35,51,38,.055);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.video-card:hover{transform:translateY(-3px);box-shadow:0 11px 23px rgba(35,51,38,.095);border-color:#c9d2ad}
+.video-visual{aspect-ratio:16/10;overflow:hidden;background:#eae5d8;margin:9px 9px 0;border-radius:13px}
+.video-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s ease}
+.video-card:hover .video-visual img{transform:scale(1.018)}
+.video-body{padding:18px 18px 17px;display:flex;flex-direction:column;flex:1}
+.video-number{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--green-700);margin-bottom:7px}
+.video-title{font:700 21px/1.18 Georgia,'Times New Roman',serif;color:var(--green-900);margin:0 0 11px}
+.video-desc{font-size:13.2px;line-height:1.56;margin:0;color:#415044;flex:1}
+.video-actions{margin-top:15px;padding-top:14px;border-top:1px solid #e7e1d3;min-height:48px;display:flex;align-items:center}
+.watch{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--green-800);color:#fff;border-radius:9px;padding:9px 12px;font-size:11px;font-weight:800;letter-spacing:.025em}
+.watch::before{content:"▶";font-size:9px}
+.watch:hover{background:var(--green-900)}
+.no-link{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#8e9787}
+
+.footer{background:linear-gradient(90deg,#315f39,#477448);border-top:0;border-radius:26px 26px 0 0;margin-top:0}
+.footer-inner{max-width:1180px;margin:auto;padding:25px 22px;color:#eef3e6;font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer a{color:#fff;text-decoration:none;font-weight:700}
+
+@media(max-width:1020px){
+  .hero{grid-template-columns:1fr 1fr;min-height:430px}.hero-copy{padding:48px 34px}.hero-photo-wrap{min-height:430px}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .topnav{position:relative}.topnav strong{width:100%;margin-bottom:4px}
+  .hero-shell{padding:18px 12px 0}.hero{grid-template-columns:1fr;border-radius:22px}.hero-copy{padding:38px 24px 32px}.hero-copy h1{font-size:43px}.hero-photo-wrap{min-height:330px}.hero-photo-wrap::after{background:linear-gradient(180deg,rgba(255,250,240,.8) 0%,rgba(255,250,240,0) 28%)}
+  .content{padding:18px 12px 55px}.volume{padding:24px 15px 22px;border-radius:22px}.video-grid{grid-template-columns:1fr}.volume-head{grid-template-columns:1fr;gap:5px}.volume-index{padding-bottom:0}.volume-title{font-size:31px}.volume-title small{display:block;margin:7px 0 0}.jumpbar-inner{padding:18px 12px 8px}.jumpbar a{min-width:135px;flex:1}
+}
+@media(max-width:460px){.hero-logo{width:240px}.hero-copy h1{font-size:38px}.video-body{padding:17px 15px}.footer{border-radius:20px 20px 0 0}}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Navegação da Coleção Coque Vivo">
+  <div class="topnav-inner">
+    <strong>Coleção Coque Vivo</strong>
+    <a href="index.html">Memorial</a>
+    <a href="colecao-noticias.html">Notícias</a>
+    <a href="colecao-trabalhos-academicos.html">Trabalhos Acadêmicos</a>
+    <a class="active" href="colecao-videos.html">Vídeos</a>
+    <a href="blog-coque-vive.html">Blog Coque Vive</a>
+  </div>
+</nav>
+
+<header class="hero-shell">
+  <div class="hero">
+    <div class="hero-copy">
+      <div class="hero-kicker">Acervo audiovisual</div>
+      <div class="hero-logo-panel"><img class="hero-logo" src="assets/colecao-videos/apresentacao/logo-coque-vivo-original.png" alt="Coleção Coque Vivo"></div>
+      <h1>Vídeos</h1>
+      <p>Registros audiovisuais reunidos na Coleção Coque Vivo, organizados em dois volumes.</p>
+    </div>
+    <div class="hero-photo-wrap"><img class="hero-photo" src="assets/colecao-videos/nova/hero-camera.jpg" alt="Registro audiovisual da Coleção Coque Vivo"></div>
+  </div>
+</header>
+
+<nav class="jumpbar" aria-label="Atalhos para os volumes">
+  <div class="jumpbar-inner"><a href="#volume1">VOLUME 1</a><a href="#volume2">VOLUME 2</a></div>
+</nav>
+
+<main class="content">
+  <section class="volume" id="volume1">
+    <header class="volume-head">
+      <div class="volume-index">Coleção Coque Vivo</div>
+      <div class="volume-title-wrap"><h2 class="volume-title">Volume 1<small>Vídeos</small></h2></div>
+    </header>
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-a-linha.jpg" alt="Imagem do vídeo A linha, a maré e a terra"></div>
+        <div class="video-body"><div class="video-number">Vídeo 01</div><h3 class="video-title">A linha, a maré e a terra</h3><p class="video-desc">Realizado em 2007 por integrantes do Projeto Coque Vive, A linha, a maré e a terra aposta na relação que o ato de rememorar possui com o presente. O documentário é levado por seus entrevistados, Dona Paulina, Seu Xavier e Dona Francisca, pela história de suas vidas e por temas como o mangue, a luta pela terra e as polêmicas relacionadas ao processo de urbanização da região da Ilha de Joana Bezerra.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-centenario.jpg" alt="Imagem do vídeo Centenário do Sul"></div>
+        <div class="video-body"><div class="video-number">Vídeo 02</div><h3 class="video-title">Centenário do Sul</h3><p class="video-desc">O vídeodocumentário Centenário do Sul, realizado por integrantes femininas do Projeto Coque Vive em 2009, nasce a partir de encontros com moradoras do Coque para que falem de suas memórias a partir de seu acervo pessoal de fotografias.</p><div class="video-actions"><a class="watch" href="https://www.youtube.com/watch?v=Zm1HvWe3_gY" target="_blank" rel="noopener">Assistir no YouTube</a></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-frei.jpg" alt="Imagem do vídeo sobre Frei Aloísio Fragoso"></div>
+        <div class="video-body"><div class="video-number">Vídeo 03</div><h3 class="video-title">Frei Aloísio Fragoso</h3><p class="video-desc">Com realização vinculada à disciplina de Telejornalismo do Curso de Comunicação da UFPE e contando com a participação de integrantes do Projeto Coque Vive, o vídeo foi produzido com o intuito de destacar a vida de Frei Aloísio Fragoso, personagem importante na história do Coque. Sua ação como agente de mobilização social é o foco principal deste vídeo produzido em 2009.</p><div class="video-actions"><a class="watch" href="https://www.youtube.com/watch?v=6Q6y1kGP3aE" target="_blank" rel="noopener">Assistir no YouTube</a></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-coque-cidade.jpg" alt="Imagem do vídeo O Coque e a Cidade"></div>
+        <div class="video-body"><div class="video-number">Vídeo 04</div><h3 class="video-title">O Coque e a Cidade</h3><p class="video-desc">Em 2009, 14 jovens com idade entre 12 e 15 anos foram introduzidos, através de uma oficina, no mundo da fotografia. Além das noções técnicas, os monitores do Projeto Coque Vive promoveram conversas sobre a história da fotografia, enfatizando esta arte como forma de comunicação. Ao final da oficina, foi produzido este vídeo no qual se destaca a relação subjetiva entre os jovens e o espaço em que habitam.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-revelando.jpg" alt="Imagem do vídeo Revelando o Coque"></div>
+        <div class="video-body"><div class="video-number">Vídeo 05</div><h3 class="video-title">Revelando o Coque</h3><p class="video-desc">Vídeo de fotografias produzido em 2007 como resultado de uma oficina com jovens moradores do Coque, ministrada por integrantes do Projeto Coque Vive. A oficina buscou incentivar os jovens a revelar seu próprio ponto de vista sobre o local em que viviam, através de fotografias tiradas por eles. As imagens integraram a exposição de mesmo título realizada em parceria com Hotel Des Art, em 2009.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v1-zip.jpg" alt="Imagem do vídeo .Zip"></div>
+        <div class="video-body"><div class="video-number">Vídeo 06</div><h3 class="video-title">.Zip</h3><p class="video-desc">Este vídeo foi realizado numa colaboração entre jovens da Oi Kabum e o Projeto Coque Vive, como produto do Edital da Gente, promovido pela própria Oi Kabum. ".Zip" lança um outro olhar sobre o processo de urbanização da cidade do Recife. Optando por uma estética lúdica, o vídeo mostra como a lógica de construção de novos imóveis modificou diretamente a realidade de dois jovens da periferia urbana.</p><div class="video-actions"><a class="watch" href="https://www.youtube.com/watch?v=1HpAROgBW5o" target="_blank" rel="noopener">Assistir no YouTube</a></div></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="volume" id="volume2">
+    <header class="volume-head">
+      <div class="volume-index">Coleção Coque Vivo</div>
+      <div class="volume-title-wrap"><h2 class="volume-title">Volume 2<small>Vídeos</small></h2></div>
+    </header>
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v2-biblioteca.jpg" alt="Imagem do vídeo Biblioteca Popular do Coque"></div>
+        <div class="video-body"><div class="video-number">Vídeo 01</div><h3 class="video-title">Biblioteca Popular do Coque</h3><p class="video-desc">O vídeo "Biblioteca Popular do Coque" foi produzido por alunos do Curso de Agentes de Comunicação Solidária (curso oferecido em 2007 para jovens da comunidade) sob a orientação de monitores da Ong Auçuba e do Projeto Coque Vive. O vídeo apresenta a Biblioteca Popular do Coque, tendo como foco a sua história, a composição de seu acervo e a sua proposta.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v2-circuito.jpg" alt="Imagem do vídeo Circuito Cultural"></div>
+        <div class="video-body"><div class="video-number">Vídeo 02</div><h3 class="video-title">Circuito Cultural</h3><p class="video-desc">Este clipe apresenta o registro de um circuito cultural realizado pela Rede Coque Vive na UFPE e em duas escolas públicas que atendem aos jovens do Coque. Os eventos promovidos problematizaram as representações sociais sobre o Coque por meio de exposições de fotografia, exibições teatrais e musicais, instalações, oficinas de fotografia, fanzine, literatura e leitura crítica das mídias.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v2-novo-olhar.jpg" alt="Imagem do vídeo Coque: um novo olhar"></div>
+        <div class="video-body"><div class="video-number">Vídeo 03</div><h3 class="video-title">Coque: um novo olhar</h3><p class="video-desc">A série de cinco reportagens especiais produzidas pela equipe da TV Jornal (SBT), reunidas sob o título de "Coque: um novo olhar", é resultado de um processo característico do Projeto Coque Vive: pensar e fazer junto. Depois de uma visita ao Núcleo Educacional Menores de São Francisco de Assis, os produtores da série resolveram abordar o Coque pouco visto: aquele não simplesmente vinculado à violência e à pobreza.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v2-desclassificados.jpg" alt="Imagem do vídeo Desclassificados"></div>
+        <div class="video-body"><div class="video-number">Vídeo 04</div><h3 class="video-title">Desclassificados</h3><p class="video-desc">O vídeo Desclassificados, curta-metragem produzido em 2009 por uma iniciativa do MABI e premiado na Mostra TV no Parque do mesmo ano, vai em busca de moradores da comunidade do Coque, vista no senso-comum da cidade do Recife como sinônimo de violência, para questionar: o que pensam sobre a classe média? Como pensam que são vistos por ela? As respostas demarcam barreiras, mas também possibilidades de diálogo.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+      <article class="video-card">
+        <div class="video-visual"><img src="assets/colecao-videos/nova/v2-plano-aberto.jpg" alt="Imagem do vídeo Plano Aberto"></div>
+        <div class="video-body"><div class="video-number">Vídeo 05</div><h3 class="video-title">Plano Aberto</h3><p class="video-desc">Em março de 2009, alunos da UFPE junto ao MABI (Movimento Arrebentando as Barreiras Invisíveis) foram protagonista do quadro "Desafio Minuto", do Programa Plano aberto, exibido na TV Clube. A equipe do programa convida e acompanha grupos de instituições que trabalham com formação em audiovisual durante a realização de um curta de um minuto.</p><div class="video-actions"><span class="no-link">Link a inserir</span></div></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="footer-inner"><span>Memorial Coque Vive · Coleção Coque Vivo</span><span><a href="linha-do-tempo.html">Linha do Tempo</a> · <a href="index.html">Página inicial</a></span></div></footer>
+</body>
+</html>

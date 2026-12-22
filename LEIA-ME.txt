@@ -1,0 +1,26 @@
+MEMORIAL COQUE VIVE — PRIMEIRA VERSÃO CONSOLIDADA
+
+Páginas incluídas:
+- index.html — capa
+- o-coque-vive.html
+- linha-do-tempo.html
+- publicacoes.html
+- colecao-noticias.html
+- colecao-trabalhos-academicos.html
+- colecao-videos.html
+
+Observação:
+A página de Trabalhos Acadêmicos mantém os 63 registros catalográficos da versão validada.
+Os arquivos PDF TA1–TA63 não estavam presentes nos materiais disponíveis nesta consolidação;
+por isso, os botões foram desativados para evitar links quebrados.
+
+
+ARQUIVO HISTÓRICO DO BLOG
+- blog-coque-vive.html — reprodução preservada do antigo Blog Coque Vive.
+- A página está integrada à capa, às páginas institucionais e às páginas da Coleção Coque Vivo.
+- As imagens históricas recuperadas foram incorporadas à reprodução.
+
+ATUALIZAÇÃO — COLEÇÃO COQUE VIVO / VÍDEOS
+A página colecao-videos.html usa as imagens históricas locais em assets/colecao-videos/.
+A capa aparece uma única vez e, logo abaixo, há os botões VOLUME 1 e VOLUME 2.
+As telas históricas de cada vídeo permanecem dentro das respectivas seções.
